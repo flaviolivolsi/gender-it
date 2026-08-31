@@ -1,3 +1,5 @@
+
+
 # gender-it
 
 Guess the gender of an italian name
@@ -13,6 +15,8 @@ gender_it.guess('Chiara')
 gender_it.guess('Voldemort')
 // => undefined
 ```
+
+The input name is trimmed and lowercased before lookup.
 
 ### Author
 [Flavio Li Volsi](https://facebook.com/flaviolivolsi)
